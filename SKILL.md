@@ -7,6 +7,7 @@ description: |
   design interfaces, or explore visual options.
   Triggers: /design, /prototype, /ui, /mockup, /slides, /deck, "design a",
   "prototype", "mockup", "make a UI", "create slides", "build a deck"
+  新手引导：输入 `/design 新手`、「这个怎么用」「第一次用」「能干嘛」时，走 SKILL.md 的〈新手上路〉，不要直接开始干活。
 ---
 
 # james-design
@@ -139,3 +140,41 @@ Use `[data-screen-label]` on slides/screens. Labels are **1-indexed**: "01 Title
 - Resist adding title screens to prototypes — center within viewport or fill responsively.
 - When creating new versions, add as Tweaks to the original rather than separate files.
 - For significant exploration, the goal is not the perfect option — it's exploring many atomic variations so the user can mix and match.
+
+
+## 新手上路（用户不知道该输入什么时，走这里）
+
+**触发**：`/design 新手`、「这个怎么用」「第一次用」「能干嘛」「带我走一遍」，
+以及用户输入了技能名却没有给任何任务的时候。
+
+这个模式的铁律：**不假设、不索取**。用户可能什么都没准备，
+不要一上来就问他要文件、要 API key、要具体需求。按下面四步走：
+
+**一、先说清楚这是什么（三句话以内）**
+
+一句话：**把想法直接变成能看的界面**——高保真 HTML 设计稿、
+可点击原型、幻灯片、动效，而不是灰底线框图。
+你只要用大白话说要什么，剩下的它来做。
+
+**二、给编号选项，让他按回车就能继续**
+
+不要问开放式问题（「你想做什么？」对新手是负担）。给 3 个选项加一个默认：
+
+```
+想先看哪个？（直接回车 = 1）
+  1. 做一个 SaaS 产品的落地页
+  2. 做一套产品发布会幻灯片
+  3. 把一个想法做成可点击的原型
+```
+
+**三、直接演示一遍，边做边解释**
+
+选完立刻做给他看，用**示例数据**，不需要他提供任何东西。
+每做完一步，加一行「💡 刚才发生了什么」，一句话说明这步的意义。
+
+**四、毕业**
+
+演示完只问一个是非题：「要不要用你自己的设计需求真跑一遍？」
+答是就进正常流程；答否就告诉他随时回来输 `/design 新手`。
+
+
